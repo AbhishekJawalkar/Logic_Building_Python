@@ -1,4 +1,4 @@
-# Logic_Building_Python
+# Logic Building in Python
 
 A growing collection of Python practice questions and solutions, built to develop problem-solving logic instead of memorising syntax. It covers topics from the very basics to advanced concepts, and new questions are added regularly.
 
